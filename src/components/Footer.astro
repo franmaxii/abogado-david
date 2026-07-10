@@ -1,0 +1,33 @@
+---
+import { CONTACT_EMAIL } from "../lib/contact";
+
+const year = new Date().getFullYear();
+---
+
+<footer id="contacto" class="bg-ink">
+  <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+    <div class="flex flex-col items-center gap-4 text-center">
+      <img
+        src="/logo.jpg"
+        alt="Escudo del despacho jurídico de David Pinzón"
+        class="h-14 w-14 rounded-full object-cover ring-1 ring-gold/60"
+      />
+      <p class="font-serif text-lg font-semibold text-parchment">
+        David Pinzón <span class="text-gold">Abogado</span>
+      </p>
+      <a
+        href={`mailto:${CONTACT_EMAIL}`}
+        class="text-sm text-parchment-dim transition-colors hover:text-gold"
+      >
+        {CONTACT_EMAIL}
+      </a>
+      <p class="text-xs text-parchment-dim/70">
+        Cariamanga, Cantón Calvas, Provincia de Loja, Ecuador
+      </p>
+    </div>
+
+    <div class="mt-8 border-t border-gold-dark/30 pt-6 text-center text-xs text-parchment-dim/60">
+      © {year} David Pinzón Ríos. Todos los derechos reservados.
+    </div>
+  </div>
+</footer>

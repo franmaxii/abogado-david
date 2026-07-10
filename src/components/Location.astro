@@ -1,0 +1,31 @@
+---
+const address = "Av. Loja y José Miguel Rosillo, Cariamanga, Cantón Calvas, Provincia de Loja, Ecuador";
+const mapSrc = `https://www.google.com/maps?q=${encodeURIComponent(address)}&output=embed`;
+---
+
+<section id="ubicacion" class="border-b border-gold-dark/30 bg-ink-soft">
+  <div class="mx-auto max-w-6xl px-4 py-16 sm:px-6 md:py-24">
+    <div class="mx-auto max-w-2xl text-center">
+      <p class="mb-3 text-sm font-semibold tracking-[0.2em] text-gold uppercase">
+        Ubicación
+      </p>
+      <h2 class="font-serif text-3xl font-semibold text-parchment sm:text-4xl">
+        Oficina en Cariamanga, Loja - Ecuador
+      </h2>
+      <p class="mt-4 text-parchment-dim">{address}</p>
+    </div>
+
+    <div class="mt-10 overflow-hidden rounded-2xl border-2 border-gold/50 shadow-2xl">
+      <iframe
+        src={mapSrc}
+        width="100%"
+        height="420"
+        style="border:0"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title={`Mapa de ubicación: ${address}`}
+      >
+      </iframe>
+    </div>
+  </div>
+</section>

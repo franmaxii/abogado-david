@@ -1,0 +1,52 @@
+---
+const highlights = [
+  { value: "5+", label: "Años de experiencia jurídico-administrativa" },
+  { value: "100%", label: "Atención remota para clientes en el exterior" },
+  { value: "1", label: "Interlocutor directo en Ecuador para tu caso" },
+];
+---
+
+<section id="sobre-mi" class="border-b border-gold-dark/30 bg-ink-soft">
+  <div class="mx-auto max-w-6xl px-4 py-16 sm:px-6 md:py-24">
+    <div class="grid gap-12 md:grid-cols-2 md:gap-16">
+      <div>
+        <p class="mb-3 text-sm font-semibold tracking-[0.2em] text-gold uppercase">
+          Sobre mí
+        </p>
+        <h2 class="font-serif text-3xl font-semibold text-parchment sm:text-4xl">
+          David Rodrigo Pinzón Ríos
+        </h2>
+        <div class="mt-6 space-y-4 text-parchment-dim leading-relaxed">
+          <p>
+            Desde 2019 me desempeño en LegalConts como asistente jurídico,
+            acompañando procesos administrativos y legales para clientes
+            ecuatorianos, muchos de ellos radicados fuera del país.
+          </p>
+          <p>
+            Esa experiencia me mostró de cerca un problema recurrente: miles
+            de ecuatorianos en el exterior necesitan resolver asuntos legales
+            en Ecuador —vender una propiedad, otorgar un poder, tramitar una
+            herencia— sin poder viajar y sin saber en quién confiar.
+          </p>
+          <p>
+            Mi trabajo es ser ese puente: un representante legal en Ecuador
+            que gestiona tu caso con seriedad, te mantiene informado a la
+            distancia y evita que pierdas tiempo o dinero por trámites mal
+            hechos.
+          </p>
+        </div>
+      </div>
+
+      <div class="flex flex-col justify-center gap-6">
+        {
+          highlights.map((item) => (
+            <div class="rounded-xl border border-gold-dark/40 bg-ink-card px-6 py-5">
+              <p class="font-serif text-3xl font-semibold text-gold">{item.value}</p>
+              <p class="mt-1 text-sm text-parchment-dim">{item.label}</p>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </div>
+</section>

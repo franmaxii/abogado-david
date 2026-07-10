@@ -1,0 +1,58 @@
+---
+const services = [
+  {
+    title: "Poderes desde el exterior",
+    description:
+      "Te asesoro sobre qué tipo de poder necesitas y coordino su correcta elaboración para que sea válido en Ecuador.",
+  },
+  {
+    title: "Venta y compra de inmuebles",
+    description:
+      "Gestión y acompañamiento legal para vender o comprar una propiedad en Ecuador sin necesidad de viajar.",
+  },
+  {
+    title: "Herencias y sucesiones",
+    description:
+      "Trámites de posesión efectiva y partición de bienes para herederos que viven fuera del país.",
+  },
+  {
+    title: "Trámites notariales y registrales",
+    description:
+      "Seguimiento de escrituras, registros de la propiedad y demás gestiones ante entidades públicas.",
+  },
+  {
+    title: "Asesoría legal a distancia",
+    description:
+      "Consultas por videollamada o WhatsApp para resolver dudas legales sin compromisos ni sorpresas.",
+  },
+  {
+    title: "Representación legal en Ecuador",
+    description:
+      "Actúo en tu nombre ante instituciones y trámites que requieren presencia física en el país.",
+  },
+];
+---
+
+<section id="servicios" class="border-b border-gold-dark/30 bg-ink">
+  <div class="mx-auto max-w-6xl px-4 py-16 sm:px-6 md:py-24">
+    <div class="mx-auto max-w-2xl text-center">
+      <p class="mb-3 text-sm font-semibold tracking-[0.2em] text-gold uppercase">
+        Servicios
+      </p>
+      <h2 class="font-serif text-3xl font-semibold text-parchment sm:text-4xl">
+        Soluciones legales pensadas para quienes viven fuera de Ecuador
+      </h2>
+    </div>
+
+    <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      {
+        services.map((service) => (
+          <div class="rounded-xl border border-gold-dark/40 bg-ink-card p-6 transition-colors hover:border-gold/60">
+            <h3 class="font-serif text-xl font-semibold text-gold">{service.title}</h3>
+            <p class="mt-3 text-sm leading-relaxed text-parchment-dim">{service.description}</p>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</section>

@@ -1,0 +1,64 @@
+---
+import { whatsappLink } from "../lib/contact";
+---
+
+<section
+  id="inicio"
+  class="relative overflow-hidden border-b border-gold-dark/30 bg-ink"
+>
+  <div
+    class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_20%_20%,rgba(201,162,39,0.12),transparent_45%),radial-gradient(circle_at_80%_60%,rgba(201,162,39,0.08),transparent_50%)]"
+    aria-hidden="true"
+  >
+  </div>
+
+  <div class="relative mx-auto grid max-w-6xl gap-12 px-4 py-16 sm:px-6 md:grid-cols-2 md:items-center md:py-24">
+    <div>
+      <p class="mb-3 text-sm font-semibold tracking-[0.2em] text-gold uppercase">
+        Abogado ecuatoriano · Atención a la diáspora
+      </p>
+      <h1 class="font-serif text-4xl font-semibold leading-tight text-parchment sm:text-5xl">
+        Asesoría legal en Ecuador para ecuatorianos que viven en el exterior
+      </h1>
+      <p class="mt-6 max-w-xl text-lg leading-relaxed text-parchment-dim">
+        Poderes, venta de inmuebles, herencias y trámites notariales resueltos
+        desde donde te encuentres, con la confianza de tratar directamente con
+        tu representante legal en Ecuador.
+      </p>
+
+      <div class="mt-8 flex flex-wrap gap-4">
+        <a
+          href={whatsappLink()}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="rounded-md bg-gold px-6 py-3 text-sm font-semibold text-ink transition-colors hover:bg-gold-light"
+        >
+          Escríbenos por WhatsApp
+        </a>
+        <a
+          href="#servicios"
+          class="rounded-md border border-gold-dark/60 px-6 py-3 text-sm font-semibold text-parchment transition-colors hover:border-gold hover:text-gold"
+        >
+          Ver servicios
+        </a>
+      </div>
+    </div>
+
+    <div class="flex justify-center md:justify-end">
+      <div class="relative">
+        <div
+          class="absolute -inset-3 rounded-2xl border border-gold/40"
+          aria-hidden="true"
+        >
+        </div>
+        <img
+          src="/david.jpg"
+          alt="Retrato del abogado David Pinzón"
+          class="relative h-80 w-64 rounded-2xl border-2 border-gold bg-parchment object-cover object-top shadow-2xl sm:h-96 sm:w-80"
+          width="320"
+          height="384"
+        />
+      </div>
+    </div>
+  </div>
+</section>
